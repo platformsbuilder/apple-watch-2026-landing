@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apple Watch Ultra 3 — Redefine Time</title>
+  <meta name="description" content="The most advanced Apple Watch ever. Titanium precision, AI health intelligence, and 72-hour battery life. Experience the future on your wrist.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⌚</text></svg>">
+</head>
+<body>
+  <!-- Cursor glow effect -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <svg class="nav-logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <rect x="6" y="2" width="12" height="20" rx="3" />
+          <line x1="9" y1="2" x2="9" y2="0" />
+          <line x1="15" y1="2" x2="15" y2="0" />
+          <line x1="9" y1="22" x2="9" y2="24" />
+          <line x1="15" y1="22" x2="15" y2="24" />
+          <circle cx="12" cy="12" r="4" />
+        </svg>
+        <span>Watch Ultra 3</span>
+      </a>
+      <div class="nav-links">
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#health" class="nav-link">Health</a>
+        <a href="#design" class="nav-link">Design</a>
+        <a href="#specs" class="nav-link">Specs</a>
+        <a href="#order" class="nav-link nav-link--cta">Pre-Order</a>
+      </div>
+      <button class="nav-menu-btn" id="navMenuBtn" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#features" class="mobile-menu-link">Features</a>
+    <a href="#health" class="mobile-menu-link">Health</a>
+    <a href="#design" class="mobile-menu-link">Design</a>
+    <a href="#specs" class="mobile-menu-link">Specs</a>
+    <a href="#order" class="mobile-menu-link mobile-menu-link--cta">Pre-Order</a>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-gradient"></div>
+      <div class="hero-particles" id="heroParticles"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge reveal-up">
+        <span class="hero-badge-dot"></span>
+        New — 2026 Collection
+      </div>
+      <h1 class="hero-title">
+        <span class="reveal-up" style="--delay: 0.1s">Time,</span>
+        <span class="hero-title-accent reveal-up" style="--delay: 0.2s">Reimagined.</span>
+      </h1>
+      <p class="hero-subtitle reveal-up" style="--delay: 0.3s">
+        The most advanced Apple Watch ever made. Grade-5 titanium body,
+        AI-driven health intelligence, and a display so bright it rivals sunlight.
+      </p>
+      <div class="hero-actions reveal-up" style="--delay: 0.4s">
+        <a href="#order" class="btn btn--primary">
+          Pre-Order Now
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
+            <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+          </svg>
+        </a>
+        <a href="#features" class="btn btn--ghost">
+          Explore Features
+        </a>
+      </div>
+      <div class="hero-price reveal-up" style="--delay: 0.5s">
+        Starting at <strong>$799</strong>
+      </div>
+    </div>
+    <div class="hero-watch reveal-scale" style="--delay: 0.3s">
+      <div class="hero-watch-glow"></div>
+      <div class="hero-watch-body">
+        <div class="watch-frame">
+          <div class="watch-screen">
+            <div class="watch-face">
+              <div class="watch-face-ring"></div>
+              <div class="watch-face-ring watch-face-ring--inner"></div>
+              <div class="watch-hand watch-hand--hour"></div>
+              <div class="watch-hand watch-hand--minute"></div>
+              <div class="watch-hand watch-hand--second"></div>
+              <div class="watch-center-dot"></div>
+              <div class="watch-complication watch-complication--top">
+                <span class="complication-label">HR</span>
+                <span class="complication-value">72</span>
+              </div>
+              <div class="watch-complication watch-complication--bottom">
+                <span class="complication-label">STEPS</span>
+                <span class="complication-value">8,421</span>
+              </div>
+              <div class="watch-complication watch-complication--left">
+                <span class="complication-label">CAL</span>
+                <span class="complication-value">340</span>
+              </div>
+              <div class="watch-complication watch-complication--right">
+                <span class="complication-label">O₂</span>
+                <span class="complication-value">98%</span>
+              </div>
+            </div>
+          </div>
+          <div class="watch-crown"></div>
+          <div class="watch-button"></div>
+        </div>
+        <div class="watch-band watch-band--top"></div>
+        <div class="watch-band watch-band--bottom"></div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll to explore</span>
+    </div>
+  </section>
+
+  <!-- Video Section -->
+  <section class="video-section" id="video">
+    <div class="video-container reveal-up">
+      <div class="video-wrapper">
+        <iframe
+          src="https://www.youtube.com/embed/PwjRUMIVMJc?autoplay=0&mute=1&loop=1&controls=1&modestbranding=1&rel=0"
+          title="Apple Watch Ultra 3 — Experience the Future"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+          loading="lazy">
+        </iframe>
+      </div>
+      <p class="video-caption">Watch the film — 2 min</p>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features" id="features">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag reveal-up">Features</span>
+        <h2 class="section-title reveal-up" style="--delay: 0.1s">
+          Every detail, <br><span class="text-accent">extraordinary.</span>
+        </h2>
+        <p class="section-subtitle reveal-up" style="--delay: 0.2s">
+          Engineered for those who demand more from every second.
+        </p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card feature-card--large reveal-up" style="--delay: 0.1s">
+          <div class="feature-card-glow"></div>
+          <div class="feature-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="8" y="4" width="32" height="40" rx="8"/>
+              <circle cx="24" cy="24" r="10"/>
+              <path d="M24 18v6l4 4"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">3000-nit Display</h3>
+          <p class="feature-desc">The brightest always-on display we've ever made. Readable in direct sunlight with ProMotion LTPO3 technology refreshing at up to 120Hz.</p>
+          <div class="feature-stat">
+            <span class="feature-stat-number">3000</span>
+            <span class="feature-stat-unit">nits peak brightness</span>
+          </div>
+        </div>
+
+        <div class="feature-card reveal-up" style="--delay: 0.2s">
+          <div class="feature-card-glow"></div>
+          <div class="feature-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M24 4L4 14v20l20 10 20-10V14L24 4z"/>
+              <path d="M24 24v20"/>
+              <path d="M4 14l20 10 20-10"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">S10 Chip</h3>
+          <p class="feature-desc">Neural Engine with 6 billion transistors. On-device AI processes health data in real time without sending it to the cloud.</p>
+        </div>
+
+        <div class="feature-card reveal-up" style="--delay: 0.3s">
+          <div class="feature-card-glow"></div>
+          <div class="feature-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M8 30c0-8.837 7.163-16 16-16s16 7.163 16 16"/>
+              <path d="M14 30c0-5.523 4.477-10 10-10s10 4.477 10 10"/>
+              <circle cx="24" cy="30" r="3"/>
+              <path d="M24 12V8"/>
+              <path d="M36 18l3-3"/>
+              <path d="M12 18l-3-3"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">72-Hour Battery</h3>
+          <p class="feature-desc">Three full days on a single charge. Low Power Mode extends that to six. Fast charging gets you to 80% in just 30 minutes.</p>
+        </div>
+
+        <div class="feature-card reveal-up" style="--delay: 0.15s">
+          <div class="feature-card-glow"></div>
+          <div class="feature-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="24" cy="24" r="18"/>
+              <path d="M24 10v14l8 8"/>
+              <circle cx="24" cy="24" r="2"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">Precision GPS</h3>
+          <p class="feature-desc">Dual-frequency L1/L5 GPS with multi-constellation support. Sub-meter accuracy even in dense urban environments and deep trails.</p>
+        </div>
+
+        <div class="feature-card reveal-up" style="--delay: 0.25s">
+          <div class="feature-card-glow"></div>
+          <div class="feature-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 38V20a12 12 0 0124 0v18"/>
+              <path d="M8 38h32"/>
+              <path d="M20 28h8"/>
+              <path d="M20 32h8"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">100m Water Resistant</h3>
+          <p class="feature-desc">Dive-ready to 100 meters. EN 13319 certified depth gauge and water temperature sensor built right in.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Health Section -->
+  <section class="health" id="health">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag reveal-up">Health Intelligence</span>
+        <h2 class="section-title reveal-up" style="--delay: 0.1s">
+          Your health, <br><span class="text-accent">decoded by AI.</span>
+        </h2>
+        <p class="section-subtitle reveal-up" style="--delay: 0.2s">
+          Advanced sensors and on-device machine learning work together to give you insights
+          that were previously only available in clinical settings.
+        </p>
+      </div>
+
+      <div class="health-grid">
+        <div class="health-card reveal-up" style="--delay: 0.1s">
+          <div class="health-card-visual">
+            <div class="health-pulse">
+              <svg viewBox="0 0 200 80" class="pulse-line">
+                <polyline points="0,40 30,40 40,20 50,60 60,30 70,50 80,40 120,40 130,10 140,70 150,25 160,55 170,40 200,40" fill="none" stroke="#F59E0B" stroke-width="2"/>
+              </svg>
+            </div>
+          </div>
+          <h3 class="health-title">Continuous Heart Monitoring</h3>
+          <p class="health-desc">Fourth-generation optical heart sensor tracks your rhythm 24/7. Detects atrial fibrillation, irregular rhythms, and high/low heart rate with clinical-grade accuracy.</p>
+        </div>
+
+        <div class="health-card reveal-up" style="--delay: 0.2s">
+          <div class="health-card-visual">
+            <div class="health-ring-container">
+              <svg viewBox="0 0 120 120" class="health-ring">
+                <circle cx="60" cy="60" r="50" fill="none" stroke="#E2E8F0" stroke-width="6"/>
+                <circle cx="60" cy="60" r="50" fill="none" stroke="#F59E0B" stroke-width="6" stroke-dasharray="280 314" stroke-linecap="round" class="health-ring-progress"/>
+              </svg>
+              <span class="health-ring-label">98%</span>
+            </div>
+          </div>
+          <h3 class="health-title">Blood Oxygen Sensing</h3>
+          <p class="health-desc">Measures SpO2 on demand and in the background during sleep. Trends surface automatically when levels dip, paired with actionable breathing exercises.</p>
+        </div>
+
+        <div class="health-card reveal-up" style="--delay: 0.3s">
+          <div class="health-card-visual">
+            <div class="health-temp">
+              <div class="temp-bar" style="--fill: 65%"></div>
+              <span class="temp-label">36.7°C</span>
+            </div>
+          </div>
+          <h3 class="health-title">Wrist Temperature</h3>
+          <p class="health-desc">Dual sensors measure wrist temperature every 5 seconds during sleep. Tracks cycle patterns, detects deviations, and provides retrospective ovulation estimates.</p>
+        </div>
+
+        <div class="health-card reveal-up" style="--delay: 0.4s">
+          <div class="health-card-visual">
+            <div class="health-brain">
+              <div class="brain-wave brain-wave--1"></div>
+              <div class="brain-wave brain-wave--2"></div>
+              <div class="brain-wave brain-wave--3"></div>
+            </div>
+          </div>
+          <h3 class="health-title">Sleep Architecture</h3>
+          <p class="health-desc">AI analyzes your sleep stages — REM, deep, and core — and correlates them with heart rate, breathing, and movement to build your personal sleep profile.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Design Section -->
+  <section class="design" id="design">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag reveal-up">Craftsmanship</span>
+        <h2 class="section-title reveal-up" style="--delay: 0.1s">
+          Forged from <br><span class="text-accent">Grade-5 Titanium.</span>
+        </h2>
+      </div>
+
+      <div class="design-showcase">
+        <div class="design-watch-3d reveal-up" style="--delay: 0.2s">
+          <div class="design-watch-container" id="designWatch">
+            <div class="design-watch-face">
+              <div class="dw-bezel"></div>
+              <div class="dw-screen">
+                <div class="dw-time" id="designWatchTime">10:09</div>
+                <div class="dw-date">THU 15</div>
+                <div class="dw-activity">
+                  <div class="dw-ring dw-ring--move"></div>
+                  <div class="dw-ring dw-ring--exercise"></div>
+                  <div class="dw-ring dw-ring--stand"></div>
+                </div>
+              </div>
+              <div class="dw-crown"></div>
+              <div class="dw-action-btn"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="design-details">
+          <div class="design-detail reveal-up" style="--delay: 0.3s">
+            <div class="detail-number">49</div>
+            <div class="detail-info">
+              <h4>Millimeter Case</h4>
+              <p>The largest Apple Watch display ever, with more room for complications, maps, and messages.</p>
+            </div>
+          </div>
+          <div class="design-detail reveal-up" style="--delay: 0.4s">
+            <div class="detail-number">64</div>
+            <div class="detail-info">
+              <h4>Grams of Precision</h4>
+              <p>Lighter than its predecessor despite a larger battery. Aerospace-grade titanium keeps weight down.</p>
+            </div>
+          </div>
+          <div class="design-detail reveal-up" style="--delay: 0.5s">
+            <div class="detail-number">2K</div>
+            <div class="detail-info">
+              <h4>Sapphire Crystal</h4>
+              <p>Flat sapphire front crystal with anti-reflective coating resists scratches and reduces glare in any light.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Color Picker -->
+      <div class="color-picker reveal-up" style="--delay: 0.3s">
+        <h3 class="color-picker-title">Choose Your Finish</h3>
+        <div class="color-options">
+          <button class="color-option color-option--active" data-color="natural" style="--swatch: #B8B8B8" aria-label="Natural Titanium">
+            <span class="color-swatch"></span>
+            <span class="color-name">Natural</span>
+          </button>
+          <button class="color-option" data-color="black" style="--swatch: #1a1a1a" aria-label="Black Titanium">
+            <span class="color-swatch"></span>
+            <span class="color-name">Black</span>
+          </button>
+          <button class="color-option" data-color="blue" style="--swatch: #2C3E6B" aria-label="Blue Titanium">
+            <span class="color-swatch"></span>
+            <span class="color-name">Blue</span>
+          </button>
+          <button class="color-option" data-color="orange" style="--swatch: #D2691E" aria-label="Orange Alpine">
+            <span class="color-swatch"></span>
+            <span class="color-name">Orange</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Specs Section -->
+  <section class="specs" id="specs">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag reveal-up">Technical Specifications</span>
+        <h2 class="section-title reveal-up" style="--delay: 0.1s">
+          Built for <br><span class="text-accent">the extremes.</span>
+        </h2>
+      </div>
+
+      <div class="specs-grid">
+        <div class="spec-item reveal-up" style="--delay: 0.1s">
+          <div class="spec-icon">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="4" y="4" width="24" height="24" rx="4"/>
+              <path d="M12 16h8M16 12v8"/>
+            </svg>
+          </div>
+          <div class="spec-info">
+            <h4>Chip</h4>
+            <p>Apple S10 SiP with 64-bit dual-core processor, Neural Engine</p>
+          </div>
+        </div>
+        <div class="spec-item reveal-up" style="--delay: 0.15s">
+          <div class="spec-icon">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="2" y="6" width="28" height="20" rx="3"/>
+              <circle cx="16" cy="16" r="5"/>
+            </svg>
+          </div>
+          <div class="spec-info">
+            <h4>Display</h4>
+            <p>Always-On Retina LTPO3 OLED, 502 sq mm, 3000 nits, 120Hz</p>
+          </div>
+        </div>
+        <div class="spec-item reveal-up" style="--delay: 0.2s">
+          <div class="spec-icon">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M16 4v4M16 24v4M4 16h4M24 16h4"/>
+              <circle cx="16" cy="16" r="8"/>
+            </svg>
+          </div>
+          <div class="spec-info">
+            <h4>Connectivity</h4>
+            <p>LTE, UMTS, Wi-Fi 6E, Bluetooth 5.3, NFC, UWB (2nd gen), Satellite SOS</p>
+          </div>
+        </div>
+        <div class="spec-item reveal-up" style="--delay: 0.25s">
+          <div class="spec-icon">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M6 22V10a4 4 0 014-4h12a4 4 0 014 4v12"/>
+              <path d="M2 22h28"/>
+              <path d="M10 22v4h12v-4"/>
+            </svg>
+          </div>
+          <div class="spec-info">
+            <h4>Durability</h4>
+            <p>IP6X dust resistant, WR100, MIL-STD-810H, -40°C to 55°C operating</p>
+          </div>
+        </div>
+        <div class="spec-item reveal-up" style="--delay: 0.3s">
+          <div class="spec-icon">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="8" y="4" width="16" height="24" rx="2"/>
+              <path d="M12 4v2h8V4"/>
+              <path d="M12 24h8"/>
+            </svg>
+          </div>
+          <div class="spec-info">
+            <h4>Battery</h4>
+            <p>Up to 72 hours normal use, 144 hours Low Power Mode. USB-C fast charging.</p>
+          </div>
+        </div>
+        <div class="spec-item reveal-up" style="--delay: 0.35s">
+          <div class="spec-icon">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M16 2l4 8h8l-6 5 2 9-8-5-8 5 2-9-6-5h8z"/>
+            </svg>
+          </div>
+          <div class="spec-info">
+            <h4>Sensors</h4>
+            <p>Optical HR (4th gen), SpO2, temperature (dual), depth gauge, compass, accelerometer, gyroscope, barometer</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Comparison Ticker -->
+  <section class="ticker">
+    <div class="ticker-track">
+      <div class="ticker-content">
+        <span class="ticker-item">3000 nit display</span>
+        <span class="ticker-dot">◆</span>
+        <span class="ticker-item">72-hour battery</span>
+        <span class="ticker-dot">◆</span>
+        <span class="ticker-item">Grade-5 Titanium</span>
+        <span class="ticker-dot">◆</span>
+        <span class="ticker-item">S10 Neural Engine</span>
+        <span class="ticker-dot">◆</span>
+        <span class="ticker-item">100m water resistant</span>
+        <span class="ticker-dot">◆</span>
+        <span class="ticker-item">Satellite SOS</span>
+        <span class="ticker-dot">◆</span>
+        <span class="ticker-item">AI health intelligence</span>
+        <span class="ticker-dot">◆</span>
+        <span class="ticker-item">USB-C fast charge</span>
+        <span class="ticker-dot">◆</span>
+        <span class="ticker-item">3000 nit display</span>
+        <span class="ticker-dot">◆</span>
+        <span class="ticker-item">72-hour battery</span>
+        <span class="ticker-dot">◆</span>
+        <span class="ticker-item">Grade-5 Titanium</span>
+        <span class="ticker-dot">◆</span>
+        <span class="ticker-item">S10 Neural Engine</span>
+        <span class="ticker-dot">◆</span>
+        <span class="ticker-item">100m water resistant</span>
+        <span class="ticker-dot">◆</span>
+        <span class="ticker-item">Satellite SOS</span>
+        <span class="ticker-dot">◆</span>
+        <span class="ticker-item">AI health intelligence</span>
+        <span class="ticker-dot">◆</span>
+        <span class="ticker-item">USB-C fast charge</span>
+        <span class="ticker-dot">◆</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Order / CTA Section -->
+  <section class="order" id="order">
+    <div class="section-container">
+      <div class="order-card reveal-up">
+        <div class="order-glow"></div>
+        <div class="order-content">
+          <span class="section-tag">Available May 2026</span>
+          <h2 class="order-title">
+            Ready to redefine <span class="text-accent">your wrist?</span>
+          </h2>
+          <p class="order-subtitle">
+            Pre-order your Apple Watch Ultra 3 today. Free delivery, free engraving,
+            and a 14-day return window — no questions asked.
+          </p>
+
+          <div class="order-tiers">
+            <div class="order-tier">
+              <h4 class="tier-name">GPS</h4>
+              <div class="tier-price">$799</div>
+              <ul class="tier-features">
+                <li>49mm Titanium Case</li>
+                <li>Always-On Display</li>
+                <li>72-hour Battery</li>
+                <li>All Health Sensors</li>
+              </ul>
+              <a href="#" class="btn btn--primary btn--full">Pre-Order GPS</a>
+            </div>
+            <div class="order-tier order-tier--featured">
+              <div class="tier-badge">Most Popular</div>
+              <h4 class="tier-name">GPS + Cellular</h4>
+              <div class="tier-price">$999</div>
+              <ul class="tier-features">
+                <li>Everything in GPS</li>
+                <li>LTE Connectivity</li>
+                <li>Satellite SOS</li>
+                <li>International Roaming</li>
+              </ul>
+              <a href="#" class="btn btn--accent btn--full">Pre-Order Cellular</a>
+            </div>
+          </div>
+
+          <p class="order-note">
+            Trade-in values available. Monthly payment options from $33.29/mo with Apple Card.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <svg class="footer-logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="6" y="2" width="12" height="20" rx="3"/>
+            <circle cx="12" cy="12" r="4"/>
+          </svg>
+          <span>Watch Ultra 3</span>
+        </div>
+        <div class="footer-links">
+          <a href="#features">Features</a>
+          <a href="#health">Health</a>
+          <a href="#design">Design</a>
+          <a href="#specs">Specs</a>
+          <a href="#order">Pre-Order</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Apple Watch Ultra 3 Landing Page. Built with care.</p>
+        <p class="footer-disclaimer">This is a concept landing page for demonstration purposes only. Apple Watch is a trademark of Apple Inc.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
